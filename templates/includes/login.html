@@ -1,0 +1,31 @@
+<div class="login-form-control shadow-md" id="login-popup">
+          <div class="form-container">
+            <div class="flex items-center justify-between mt-4 mb-3">
+              <strong class="text-xl font-semibold">Login Here</strong>
+              <button type="button" class="text-rose-500 text-lg font-semibold hover:text-rose-600 transition duration-500 ease-in" onclick="loginFormClose()">Close</button>
+            </div>
+            <form action="" method="POST">
+              <div class="mb-3">
+                <label for="username" class="form-label font-semibold">Username:</label>
+                <input type="text" class="form-control" id="username" name="username" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label font-semibold">Email:</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+              </div>
+              <div class="mb-3">
+                <label for="password" class="form-label font-semibold">Password:</label>
+                <input type="password" class="form-control" id="password" name="password" required>
+              </div>
+              <div class="">
+
+              </div>
+              <div class="mb-3">
+                <p>Forgot Password?  <a href="#" class="text-lg font-semibold text-blue-600 hover:text-blue-500 gap-1 transition duration-500" onclick="openPopupForgotPassword()">Reset With Email</a></p>
+                <p>Don't have an account? <a href="" class="text-lg font-semibold text-blue-600 hover:text-blue-500 gap-1 transition duration-500">Sign Up</a></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary flex items-center justify-center w-full text-uppercase font-semibold font-Ovo">Login</button>
+            </form>
+          </div>
+</div>

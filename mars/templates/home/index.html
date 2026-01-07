@@ -1,0 +1,89 @@
+{% extends 'main/base.html' %}
+
+{% load static %}
+
+
+{% block content %}
+<div class="container w-[100%] mx-auto px-4" xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html"
+     xmlns="http://www.w3.org/1999/html">
+    <nav class="header">
+      <div class="">
+        {% include 'includes/header.html' %}
+      </div>
+    </nav>
+
+  <main class="main-container">
+    <div class="main-content">
+      <img src="{% static 'assets/FB_IMG_17576616873548808.jpg' %}" alt="Image">
+    </div>
+    <div class="main-contents w-[60%] mx-auto px-4">
+      <h1 class="mb-3 mt-4">Hi!</h1>
+      <strong class="mb-3">I'm Marcus Edidiong Cletus</strong>
+      <div class="web flex items-center">
+        <img src="{% static 'assets/web.jpg' %}" alt="" class="mt-[-8%]">
+        <h2 class="mb-3">A Web Developer</h2>
+      </div>
+      <div class="c-s">
+        <img src="{% static '/assets/cs.png' %}" alt="">
+        <p class="mb-3">Studied Computer Science</p>
+      </div>
+      <div class="social-icons mt-4 mb-4">
+        <a href="https://github.com/EdiCeM24"><img src="{% static '/assets/github.png' %}" alt="" class="social-icon-img"></a>
+        <a href="https://linkedin.com/in/cletus-marcus"><img src="{% static '/assets/linkedin.png' %}" alt="" class="social-icon-img"></a>
+        <a href="https://facebook.com/Marcus-Edidiong"><img src="{% static '/assets/facebook.png' %}" alt="" class="social-icon-img"></a>
+        <a href="https://twitter.com/edi_cem24"><img src="{% static '/assets/twitter.jpg' %}" alt="" class="social-icon-img"></a>
+      </div>
+      <div class="links">
+        <a href="" class="contact-pointer" data-bs-toggle="modal" data-bs-target="#exampleModal">Contact me <img src="{% static '/assets/pointer.jpg' %}" alt="" class="pointer"></a>
+        <a href="{% static '/assets/best_resume (2).pdf' %}" download title="Download" class="resume">Resume  <i class="bi bi-download"></i></a>
+      </div>
+    </div>
+
+    <!---- ABOUT PAGE SECTION ---->
+    <div class="">
+      {% include 'includes/about.html' %}
+    </div>
+      
+
+
+    <!--- SIGNUP AND LOGIN MODAL PAGE --->
+    <div class="">
+      {% include 'includes/auth-popup.html' %}
+    </div>
+     
+
+    <!--CONTACT MODAL-->
+    <div class="">
+      {% include 'includes/contact.html' %}
+    </div>
+
+    <!------ PORTFOLIO PAGE SECTION ------>
+    <div class="">
+      {% include 'includes/portfolio.html' %}
+    </div>
+
+      <!--Programming Ability Page-->
+      <div class="">
+         {% include 'includes/strength.html' %}
+      </div>
+
+
+       <!-- Signup Popup Form -->
+       <div class="">
+          {% include 'includes/signup.html' %}
+       </div>
+
+        <!-- LOGIN Popup Form -->
+        <div class="">
+          {% include 'includes/login.html' %}
+        </div>
+
+          <div class="">
+            <!---- SERVICES SECTION PAGE ---->
+            {% include 'includes/services.html' %}
+          </div>
+        </div>
+  </main>
+
+  
+{% endblock content %}

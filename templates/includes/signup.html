@@ -1,0 +1,48 @@
+<div class="signup-form-control shadow-md" id="signup-popup">
+  <div class="form-container">
+    <div class="flex items-center justify-between mt-4 mb-3">
+      <strong class="">Sign Up Here</strong>
+      <button type="button" class="text-rose-500 text-lg font-semibold hover:text-rose-600 transition duration-500 ease-in" onclick="formClose()">Close</button>
+    </div>
+    <form action="" method="POST">
+      <div class="mb-3">
+        <label for="first_name" class="form-label font-semibold">First Name:</label>
+        <input type="text" class="form-control" id="first_name" name="first_name" required>
+      </div>
+      <div class="mb-3">
+        <label for="last_name" class="form-label font-semibold">Last Name:</label>
+        <input type="text" class="form-control" id="last_name" name="last_name" required>
+      </div>
+      <div class="mb-3">
+        <label for="username" class="form-label font-semibold">Username:</label>
+        <input type="text" class="form-control" id="username" name="username" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label font-semibold">Email:</label>
+        <input type="email" class="form-control" id="email" name="email" required>
+      </div>
+      <div class="mb-3">
+        <label for="password" class="form-label font-semibold">Password:</label>
+        <input type="password" class="form-control" id="password" name="password" required>
+      </div>
+      <div class="mb-3 flex items-center justify-between">
+        <p>Have an account?  <a href="" class="text-lg font-semibold text-blue-600 hover:text-blue-500 gap-1 transition duration-500">Login</a></p>
+        <a href="#" onclick="openPopupForgotPassword()" class="text-lg font-semibold text-blue-600 hover:text-blue-500 gap-1 transition duration-500">Forgot Password?</a>
+      </div>
+      <div class="mb-3 flex items-center gap-1">
+        <input type="checkbox" name="is_active">
+        <p>By clicking Sign Up, you agree to our <a href="" class="tex-xl text-blue-600 hover:text-blue-500 font-semibold transition duration-500 gap-1">Terms and Conditions</a> and <a href="" class="tex-xl text-blue-600 hover:text-blue-500 font-semibold transition duration-500 gap-1">Privacy Policy</a></p>
+      </div>
+
+      <button type="submit" class="btn btn-primary flex items-center justify-center w-full text-uppercase font-semibold font-Ovo">Sign Up</button>
+    </form>
+    <div class="flex items-center justify-center flex-col mt-2 mb-3 p-2">
+      <strong class="text-md font-semibold text-rose-700">Or</strong>
+      <p class="text-md font-semibold text-rose-700">Sign Up with Social Accounts</p>
+    </div>
+    <div class="flex items-center justify-between hover:shadow-md mt-2 mb-3 p-3">
+      <a href=""><img src="/public/assets/google.png" alt="" class="w-8 rounded-md"></a>
+      <a href=""><img src="/public/assets/github.png" alt="" class="w-8 rounded-md"></a>
+    </div>
+  </div>
+</div>

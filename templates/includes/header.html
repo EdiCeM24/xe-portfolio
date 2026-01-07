@@ -1,0 +1,24 @@
+{% load static %}
+
+<nav class="header">
+      <div class="logo">
+        <a href="/" class="">
+          <img src="{% static '/assets/mylogo-name.png' %}" alt="Logo" class="img-logo">
+        </a>
+      </div>
+
+      
+        <div class="header-modal ">
+          <button type="button" class="btn btn-primary about-page-btn" id="modalAbout">About</button>
+          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@fat">Contact</button>
+          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop">Portfolio</button>
+          <button type="button" class="btn btn-primary" id="openModalBtn">Strength</button>
+          <button type="button" class="btn btn-primary services-page-btn" id="openModalServices">Services</button>
+        </div>
+        <div class="loginBtn gap-[30%]">
+          <button class="dropBtn btn btn-secondary">Login</button>
+        </div>
+        <!--For Mobile View-->
+     
+
+    </nav>
