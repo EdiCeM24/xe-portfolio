@@ -58,6 +58,8 @@ INSTALLED_APPS = [
     # 'allauth.socialaccount.providers.github',
 ]
 
+SITE_ID = 1
+
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
@@ -153,6 +155,13 @@ STATIC_URL = 'static/'
 STATICFILES_DIRS = [
   os.path.join(BASE_DIR / 'static')
 ]
+
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+
+# Media files (User uploaded files)
+MEDIA_URL = '/'
+MEDIA_ROOT = os.path.join(BASE_DIR / 'media')
+
 
 SOCIALACCOUNT_PROVIDERS = {
     'google': {

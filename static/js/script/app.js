@@ -1,7 +1,5 @@
-// const dropMenuEl = document.getElementById("dropMenu");
-// const asideEl = document.getElementById("aside");
-// const closeEl = document.getElementById("close");
-const openModalServicesEl = document.getElementById("openModalServices");
+
+const openModalServicesEl = document.getElementById("open-services");
 const servicesContainerEl = document.getElementById("services-container");
 const servicesCloseEl = document.getElementById("services-closeBtn");
 
@@ -13,7 +11,7 @@ const aboutContainerEl = document.getElementById("about-container");
 
 // STRENGTHS
 const openModalBtnEl = document.getElementById("openModalBtn"); // Target
-const modalStrength = document.getElementById("modal-strength")
+const modalStrength = document.getElementById("strength");
 const strengthCloseBtnEl = document.querySelector("#strength-closeBtn");
 
 

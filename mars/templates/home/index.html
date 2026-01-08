@@ -13,11 +13,38 @@
     </nav>
 
   <main class="main-container">
-    <div class="main-content">
+    <div class="main-content flex items-center justify-center flex-col">
       <img src="{% static 'assets/FB_IMG_17576616873548808.jpg' %}" alt="Image">
+
+      <div class=" flex items-center justify-between bg-gray-50 mt-2 mb-2 p-4 rounded-md w-[50%]" id="message-container">
+        <div class="">
+          {% if messages %}
+              {% for message in messages %}
+                {% if message.tags == 'error' %}
+                    <span><h4 class="text-rose-950">{{ message }}</h4></span> 
+                  {% else %}
+                    <span><h4 class="text-blue-950">{{ message }}</h4></span> 
+                {% endif %}
+              {% endfor %}  
+          {% endif %}   
+        </div>
+         <button type="button" id="message-clear" class="text-rose-600 text-3xl font-semibold">&times;</button>        
+      </div>
     </div>
     <div class="main-contents w-[60%] mx-auto px-4">
-      <h1 class="mb-3 mt-4">Hi!</h1>
+      <div class="flex items-center gap-3">
+        <h1 class="">Hi!</h1>
+        <span class="gap-8">
+          {% if user %} 
+              {% if user.is_authenticated %}
+                <span class="text-blue-500 mt-3 text-lg font-semibold">{{user.username}}</span>
+                  {% else %}
+                  <p class="text-blue-500 mt-3">You' re welcome.</p>
+              {% endif %}    
+            
+          {% endif %}
+        </span>
+      </div>
       <strong class="mb-3">I'm Marcus Edidiong Cletus</strong>
       <div class="web flex items-center">
         <img src="{% static 'assets/web.jpg' %}" alt="" class="mt-[-8%]">
@@ -70,12 +97,12 @@
 
        <!-- Signup Popup Form -->
        <div class="">
-          {% include 'includes/signup.html' %}
+          {% include 'includes/auth/signup.html' %}
        </div>
 
         <!-- LOGIN Popup Form -->
         <div class="">
-          {% include 'includes/login.html' %}
+          {% include 'includes/auth/login.html' %}
         </div>
 
           <div class="">

@@ -8,4 +8,19 @@ urlpatterns = [
     views.home, 
     name='home'
   ),
+  path(
+    'contact', 
+    views.contact, 
+    name='contact'
+  ),
+  path(
+    'signup', 
+    views.signupView, 
+    name='signup'
+  ),
+  path(
+    'login',
+    views.loginView,
+    name='login'
+  )
 ]

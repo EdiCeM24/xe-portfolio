@@ -5,14 +5,12 @@
               <button type="button" class="text-rose-500 text-lg font-semibold hover:text-rose-600 transition duration-500 ease-in" onclick="loginFormClose()">Close</button>
             </div>
             <form action="" method="POST">
+              {% csrf_token %}
               <div class="mb-3">
                 <label for="username" class="form-label font-semibold">Username:</label>
                 <input type="text" class="form-control" id="username" name="username" required>
               </div>
-              <div class="mb-3">
-                <label for="email" class="form-label font-semibold">Email:</label>
-                <input type="email" class="form-control" id="email" name="email" required>
-              </div>
+              
               <div class="mb-3">
                 <label for="password" class="form-label font-semibold">Password:</label>
                 <input type="password" class="form-control" id="password" name="password" required>

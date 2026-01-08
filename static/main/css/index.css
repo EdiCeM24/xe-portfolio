@@ -2,6 +2,7 @@
 
 * {
   box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
 }
 :root {
   --color-white: #fff;
@@ -15,11 +16,10 @@
 body {
   margin: 0;
   padding: 0;
-  min-height: 100vh;
-  font-family: "Outfit", sans-serif;
+  height: 100vh;
   background-color: var(--color-white);
   overflow: hidden;
-   font-family: "Ovo", serif;
+  font-family: "Ovo", serif;
 }
 .pointer {
   width: 10%;
@@ -29,6 +29,7 @@ body {
   flex-direction: column;
   overflow-x: hidden;
   margin-left: 35%;
+  overflow-y: hidden;
   padding: 20px;
   background-color: #367cfb;
   width: 100%;
@@ -171,22 +172,29 @@ body {
   width: 100%;
 }
 .signup-form-control {
-  width: 400px;
+  width: 450px;
   background-color: #eaf;
   border-radius: 6px;
   position: absolute;
   top: 3%;
-  left: 65%;
+  left: 40%;
   transform: translateY(-50%, -50%) scale(0.1);
   align-items: center;
   padding: 30px 30px;
   color: #333;
   visibility: hidden;
   transition: transform 0.4s top 0.4s;
-  height: 135%;
+  height: 200%;
   max-height: fit-content;
   box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.4);
   scroll-behavior: auto;
+  overflow-y: auto;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
 }
 .open-popup {
   visibility: visible;
@@ -405,6 +413,7 @@ body {
   max-width: 800px;
   overflow-y: auto;
   border-radius: 8px;
+  transition: .4s all ease-in-out;
 }  
   /** Initial state (off-screen above and hidden) **/
 .show {
@@ -414,7 +423,7 @@ body {
   display: none;
 }
 /** STRENGTH MODAL **/
-.body-strength {
+.bode-strength {
   display: none;
    position: fixed;
   top: 1%;
@@ -443,11 +452,11 @@ body {
   overflow-y: auto;
   border-radius: 8px;
 } 
-.body-strength.active {
+.bode-strength.active {
   visibility: visible;
   opacity: 1
 }
-.body-strength.active {
+.bode-strength.active {
   opacity: 1;
   /** Final state (in view) **/
   transform: translateY(0);
@@ -505,6 +514,14 @@ body {
   /** Final state (in view) **/
   transform: translateY(0);
 }
+.delete {
+  visibility: hidden;
+}
+.form {
+  display: none;
+}
+
+
 
 
 .main-footer {
